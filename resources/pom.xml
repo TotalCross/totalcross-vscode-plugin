@@ -11,7 +11,8 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <totalcross.activation_key>${'activation_key'}</totalcross.activation_key>
+        <!-- Set TOTALCROSS_ACTIVATION_KEY in your environment or specify your own key locally. -->
+        <totalcross.activation_key>${env.TOTALCROSS_ACTIVATION_KEY}</totalcross.activation_key>
     </properties>
 
     <dependencies>
